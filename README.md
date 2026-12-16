@@ -1,4 +1,4 @@
-# MACHINE-LEARNING-CLASS-NOTES
+<img width="240" height="240" alt="image" src="https://github.com/user-attachments/assets/6c0340fe-213f-48f2-a92d-7378d4b65077" />
 
 # Machine Learning Class Notes
 
